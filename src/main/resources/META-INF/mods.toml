@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="elementos"
+version="0.1.0"
+displayName="Reinos Elementales"
+description="Biomas elementales, razas, companeros y familia."

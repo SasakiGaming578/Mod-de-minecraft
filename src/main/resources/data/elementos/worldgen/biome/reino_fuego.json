@@ -1,0 +1,50 @@
+{
+ "has_precipitation": false,
+ "temperature": 2.0,
+ "downfall": 0.0,
+ "effects": {
+  "sky_color": 16738858,
+  "fog_color": 16738858,
+  "water_color": 5907480,
+  "water_fog_color": 5907480,
+  "grass_color": 9071146,
+  "foliage_color": 9071146
+ },
+ "spawners": {
+  "monster": [
+   {
+    "type": "elementos:slime_fuego",
+    "weight": 40,
+    "minCount": 1,
+    "maxCount": 3
+   }
+  ],
+  "creature": [
+   {
+    "type": "elementos:companero",
+    "weight": 10,
+    "minCount": 1,
+    "maxCount": 2
+   }
+  ]
+ },
+ "spawn_costs": {},
+ "carvers": {},
+ "features": [
+  [],
+  [
+   "minecraft:lake_lava_surface"
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+   "minecraft:patch_dead_bush_badlands"
+  ],
+  []
+ ]
+}

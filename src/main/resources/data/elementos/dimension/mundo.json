@@ -1,0 +1,60 @@
+{
+ "type": "minecraft:overworld",
+ "generator": {
+  "type": "minecraft:noise",
+  "settings": "minecraft:overworld",
+  "biome_source": {
+   "type": "minecraft:multi_noise",
+   "biomes": [
+    {
+     "biome": "elementos:reino_fuego",
+     "parameters": {
+      "continentalness": 0,
+      "erosion": 0,
+      "weirdness": 0,
+      "depth": 0,
+      "offset": 0,
+      "temperature": 0.6,
+      "humidity": -0.5
+     }
+    },
+    {
+     "biome": "elementos:reino_agua",
+     "parameters": {
+      "continentalness": 0,
+      "erosion": 0,
+      "weirdness": 0,
+      "depth": 0,
+      "offset": 0,
+      "temperature": -0.2,
+      "humidity": 0.6
+     }
+    },
+    {
+     "biome": "elementos:reino_viento",
+     "parameters": {
+      "continentalness": 0,
+      "erosion": 0,
+      "weirdness": 0,
+      "depth": 0,
+      "offset": 0,
+      "temperature": -0.6,
+      "humidity": -0.3
+     }
+    },
+    {
+     "biome": "elementos:reino_tierra",
+     "parameters": {
+      "continentalness": 0,
+      "erosion": 0,
+      "weirdness": 0,
+      "depth": 0,
+      "offset": 0,
+      "temperature": 0.3,
+      "humidity": 0.3
+     }
+    }
+   ]
+  }
+ }
+}

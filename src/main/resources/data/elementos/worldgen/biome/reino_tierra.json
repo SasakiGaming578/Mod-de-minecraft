@@ -1,0 +1,48 @@
+{
+ "has_precipitation": true,
+ "temperature": 0.8,
+ "downfall": 0.6,
+ "effects": {
+  "sky_color": 12101760,
+  "fog_color": 12101760,
+  "water_color": 4872752,
+  "water_fog_color": 4872752,
+  "grass_color": 6978096,
+  "foliage_color": 6978096
+ },
+ "spawners": {
+  "monster": [
+   {
+    "type": "elementos:slime_tierra",
+    "weight": 40,
+    "minCount": 1,
+    "maxCount": 3
+   }
+  ],
+  "creature": [
+   {
+    "type": "elementos:companero",
+    "weight": 10,
+    "minCount": 1,
+    "maxCount": 2
+   }
+  ]
+ },
+ "spawn_costs": {},
+ "carvers": {},
+ "features": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+   "minecraft:trees_birch_and_oak"
+  ],
+  []
+ ]
+}
